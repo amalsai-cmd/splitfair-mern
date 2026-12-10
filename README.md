@@ -1,3 +1,8 @@
+<img width="1919" height="1200" alt="Screenshot 2026-12-10 213347" src="https://github.com/user-attachments/assets/339684ef-e08f-4b30-94b3-9d7e2a2f4f7a" />
+<img width="1919" height="1200" alt="Screenshot 2026-12-10 213333" src="https://github.com/user-attachments/assets/b2614045-792d-4e35-80ac-a19f99b6a20a" />
+<img width="1918" height="1111" alt="Screenshot 2026-12-10 210507" src="https://github.com/user-attachments/assets/f3a3054c-515b-45bc-814d-88faa0b269ba" />
+
+
 # SplitFair — MERN Shared Expense & Debt Settlement Ledger
 
 SplitFair is a full-stack web application built with MongoDB, Express.js, React.js, and Node.js that helps roommates, trip groups, and shared households log group expenses and compute the minimum number of transfers required to settle all balances.
